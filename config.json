@@ -2,7 +2,7 @@
   "server": {
     "host": "noxminesmp.mcsh.gg", 
     "port": 25565,
-    "version": "1.21.11"
+    "version": "1.21.4"
   },
   "bot": {
     "username": "aurora_assistant",
