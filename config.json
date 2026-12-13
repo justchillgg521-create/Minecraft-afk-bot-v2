@@ -1,7 +1,7 @@
 {
   "server": {
     "host": "noxminesmp.mcsh.gg", 
-    "port": 42422,
+    "port": 25565,
     "version": "1.21.11"
   },
   "bot": {
