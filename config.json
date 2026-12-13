@@ -1,8 +1,8 @@
 {
   "server": {
-    "host": "ip_of_your_smp_server", 
+    "host": "noxminesmp.mcsh.gg", 
     "port": 42422,
-    "version": "1.21.4"
+    "version": "1.21.11"
   },
   "bot": {
     "username": "aurora_assistant",
